@@ -1,16 +1,16 @@
 # Nova sede do Agrupamento 1246: maquetes 3D
 
-Maquete 3D das três propostas para a nova sede do Agrupamento 1246 (São Pedro e São João do Estoril), no Parque Urbano da Quinta da Carreira, em Cascais.
+Maquete 3D das três hipóteses para a nova sede do Agrupamento 1246 (São Pedro e São João do Estoril), no Parque Urbano da Quinta da Carreira, em Cascais.
 
-| Proposta | Área do edifício | Abrir diretamente |
+| Hipótese | Área do edifício | Abrir diretamente |
 |---|---|---|
 | Opção A, dentro da área indicada pela Câmara | 150 m² | `#A` |
-| Solução intermédia, programa ajustado (primeiro estudo) | 200 m² | `#I` |
+| Solução intermédia, um bom equilíbrio | 200 m² | `#I` |
 | **Opção B, a nossa preferência**, com o programa completo | 251 m² | `#B` |
 
 As três têm, à parte, o mesmo anexo de arrumos de 26 m².
 
-Nas três, a frente fica virada ao parque, com escadas e rampa. Do lado do estacionamento há só a segunda saída, por segurança. A porta do anexo também abre para a frente. As casas de banho são acessíveis nas três, com espaço para uma cadeira de rodas dar a volta.
+Nas três, a frente fica virada ao parque, com escadas e rampa. Do lado do estacionamento há só a segunda saída, por segurança. A porta do anexo também abre para a frente, e o anexo não tem janelas, por segurança. As casas de banho são acessíveis nas três, com espaço para uma cadeira de rodas dar a volta.
 
 **Página:** https://davgonca.github.io/agr1246-sede-maquetes/ (abre na Opção B)
 
