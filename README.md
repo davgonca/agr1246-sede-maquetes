@@ -10,6 +10,8 @@ Maquete 3D das três propostas para a nova sede do Agrupamento 1246 (São Pedro 
 
 As três têm, à parte, o mesmo anexo de arrumos de 26 m².
 
+Nas três, a frente fica virada ao parque, com escadas e rampa. Do lado do estacionamento há só a segunda saída, por segurança. A porta do anexo também abre para a frente.
+
 **Página:** https://davgonca.github.io/agr1246-sede-maquetes/ (abre na Opção B)
 
 ## Como usar
